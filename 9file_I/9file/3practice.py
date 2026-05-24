@@ -1,0 +1,11 @@
+def generatetable(n):
+    table = ""
+    for i in range(1,11):
+        table += f"{n} X {i} = {n*i}\n"
+
+    with open("9chapter/tables.txt{n}", "w") as f:
+        f.write(table)
+  
+
+for i in range(2,21):
+    generatetable(i)    
